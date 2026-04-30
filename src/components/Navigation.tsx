@@ -43,7 +43,7 @@ export default function Navigation({ currentPath }: NavProps) {
     typeof avatarUrl === "string"
       ? avatarUrl
       : // Astro can type asset imports as ImageMetadata, which is `{ src, width, height, ... }`
-        (avatarUrl as unknown as { src?: string }).src ?? "";
+        ((avatarUrl as unknown as { src?: string }).src ?? "");
 
   // Match the existing behavior (lock scroll when mobile nav is open).
   useEffect(() => {
@@ -91,7 +91,7 @@ export default function Navigation({ currentPath }: NavProps) {
               <div className={styles.workLocation}>
                 <div>
                   <Icon svg={WorkIcon} />
-                  Incite Interactive
+                  Roblox
                 </div>
                 <div>
                   <Icon svg={LocationIcon} />
@@ -192,7 +192,7 @@ export default function Navigation({ currentPath }: NavProps) {
             <div className={styles.workLocation}>
               <div>
                 <Icon svg={WorkIcon} />
-                Incite Interactive
+                Roblox
               </div>
               <div>
                 <Icon svg={LocationIcon} />
