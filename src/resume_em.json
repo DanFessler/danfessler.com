@@ -1,0 +1,186 @@
+{
+  "name": "Dan Fessler",
+  "title": "Engineering & Product Leader, UI Systems",
+  "email": "dan@danfessler.com",
+  "phone": "760.985.4865",
+  "website": "danfessler.com",
+  "summary": "Engineering and product leader with 20 years in interactive entertainment across consumer-facing games, UGC platforms, avatar expression, AI-native products, and high-craft UI systems.\nI have led and grown multidisciplinary teams from founding stage through scaled production, including 30+ person organizations spanning UI/UX, web, tools, brand, first-party experiences, and character cosmetics. I stay close to the work: reviewing architecture, building prototypes, clarifying tradeoffs, and helping teams turn ambiguous product bets into shipped experiences.\nI bring a rare blend of client-side engineering depth, creative direction, user experience judgment, and management practice. I am strongest where product, design, research, backend/platform engineering, and client UI teams need shared language, fast learning loops, and a high quality bar for consumer-facing experiences.",
+  "highlights": [
+    "20 years building consumer-facing interactive entertainment across mobile, social, web, AI, avatar, and UGC platforms",
+    "10+ years in executive and team leadership roles; built, managed, and mentored multidisciplinary teams of 15-30+",
+    "Client-side product UI background: JavaScript/TypeScript, React, Luau, Canvas2D, WebGL, Unity/C#, design systems, tooling, and performance-minded interaction work",
+    "Strong product partnership: translated ambiguous ideas into prototypes, roadmaps, scope tradeoffs, and production-quality releases with product, design, research, engineering, and executive stakeholders",
+    "User experience focus from both engineering and creative leadership; deep instincts for clarity, polish, storytelling, accessibility of complex workflows, and player/member delight",
+    "AI-forward leader: co-founded an AI-first studio, shipped agentic UGC prototypes, and uses GenAI as a multiplier for exploration, tooling, and iteration",
+    "Comfortable with distributed, cross-discipline teams and high-ambiguity product cycles where judgment is validated through customer signals, usage data, and rapid experimentation"
+  ],
+  "experience": [
+    {
+      "company": "Roblox",
+      "logo": "/roblox_logo.png",
+      "title": "Senior Software Engineer (Experience / UI Systems)",
+      "dates": "Aug 2025 - present",
+      "description": "Senior Software Engineer on Roblox's Expression team, building avatar expression features and frontend platform capabilities that power player-facing Avatar experiences at consumer scale.",
+      "highlights": [
+        "Contributed to a large company-wide initiative bringing cosmetic makeup to avatars, improving thumbnailing and rendering pipelines that serve millions of players",
+        "Bridged creative and engineering concerns on avatar rendering quality, helping translate visual intent into scalable technical implementation",
+        "Improved internal developer tooling through an org-wide debugging framework across client and web-proxy layers, accelerating client-side development on Roblox's Luau/React frontend platform",
+        "Worked on integrating JSX-style language syntax into Luau to improve UI authoring ergonomics and frontend developer velocity",
+        "Raised engineering quality through design reviews, code reviews, pragmatic iteration, and clear communication across product, design, and engineering partners"
+      ],
+      "projects": [
+        {
+          "name": "Roblox",
+          "description": "Global immersive platform where avatar identity, expression, and discovery reach millions of players.",
+          "url": "https://www.roblox.com"
+        },
+        {
+          "name": "Avatar Makeup",
+          "description": "Company-wide avatar customization launch introducing modular makeup across Marketplace and avatar customization surfaces.",
+          "url": "https://about.roblox.com/newsroom/2026/03/avatar-makeup-launch-roblox-marketplace"
+        }
+      ]
+    },
+    {
+      "company": "Incite Interactive",
+      "logo": "/incite_logo_thumb.png",
+      "title": "Co-founder (Product, Engineering, and Creative Leadership)",
+      "dates": "May 2023 - 2025",
+      "description": "Co-founded an AI-first games and product studio funded by a16z SPEEDRUN. Led product, engineering, design, creative, and brand work while launching Incite Worlds, an agentic UGC platform, and developing Auravale, an agentic life sim built on the platform.",
+      "highlights": [
+        "Recruited, grew, and managed a cross-discipline team of roughly 15 artists, designers, and engineers with clear ownership, high craft standards, and sustainable execution rhythms",
+        "Partnered across product, design, engineering, and research signals to turn a broad AI/UGC vision into testable prototypes, roadmap decisions, and production releases",
+        "Drove feature, scope, and timeline tradeoffs as both company leader and hands-on builder, keeping product learning moving without losing sight of technical maintainability",
+        "Designed and implemented AI-native visual programming experiences in React to make agentic scenario authoring more accessible and less intimidating for creators",
+        "Developed and open-sourced React-Dockable, a dockable UI system used by Incite Worlds to support complex tools, customizable workflows, and rapid product iteration",
+        "Used GenAI and agentic systems as core product primitives rather than demos, exploring how AI changes creation, storytelling, tooling, and user experience"
+      ],
+      "projects": [
+        {
+          "name": "Incite Worlds",
+          "description": "Agentic UGC platform; led product and engineering direction while shipping creator-facing web experiences and prototypes.",
+          "url": "https://inciteworlds.com"
+        },
+        {
+          "name": "Auravale",
+          "description": "Agentic life sim built on Incite Worlds; directed product, character, animation, and creator workflows from prototype through production.",
+          "url": "https://auravale.io"
+        }
+      ]
+    },
+    {
+      "company": "Manticore Games",
+      "logo": "/manticore_games_logo.jpg",
+      "title": "Chief Visual Officer (Founding Team)",
+      "dates": "Jan 2017 - May 2023",
+      "description": "Joined Manticore as employee #1 to build Core, a next-generation UGC platform. Reported to the CEO and led UI/UX, Web, Tools, Marketing, Brand Partnerships, First Party experiences, and Character Cosmetics while remaining hands-on with frontend prototypes, web experiences, tooling, and technical art systems.",
+      "highlights": [
+        "Built and scaled teams of 30+ across multiple disciplines; established quality bars, critique culture, execution rhythms, and leadership practices for a growing organization",
+        "Acted as an engineering/product partner to executive, product, design, engineering, and insights stakeholders on creator-facing and player-facing platform experiences",
+        "Navigated complex project tradeoffs across feature scope, brand priorities, creator tooling, first-party content, staffing, and launch timelines",
+        "Drove rapid experimentation through coded prototypes for UX patterns, creator workflows, world discovery, and visual programming before committing to larger builds",
+        "Built client-side prototypes and production web experiences using React/SSG, Canvas2D, and JavaScript to communicate product direction and reduce decision risk",
+        "Created internal tools, pipelines, shaders, and visual systems that improved iteration speed, consistency, and long-term maintainability across teams"
+      ],
+      "projects": [
+        {
+          "name": "Core",
+          "description": "UGC platform; led UI/UX, web, tools, brand, first-party, and character cosmetics efforts while building prototypes and tooling for creator and discovery experiences.",
+          "url": "https://coregames.com"
+        },
+        {
+          "name": "Core Visual Programming",
+          "description": "React prototype for accessible creator scripting that compiled to Lua, built to test interaction patterns and reduce product ambiguity.",
+          "url": "https://coreflow.netlify.app/"
+        },
+        {
+          "name": "Art Directing the Metaverse",
+          "description": "Published perspective on bringing creative direction, systems thinking, and quality standards to an open-ended UGC platform.",
+          "url": "https://magazine.artstation.com/2020/05/art-directing-the-multiverse/"
+        }
+      ]
+    },
+    {
+      "company": "Zynga",
+      "logo": "/zynga_logo.jpg",
+      "title": "Art Director (R&D + Production)",
+      "dates": "Sep 2012 - Dec 2016",
+      "description": "Art Director across shipped mobile/social titles and R&D prototypes. Worked with designers, engineers, and production teams to explore new interaction concepts, ship live products, and keep quality high under real delivery constraints.",
+      "highlights": [
+        "Led creative direction and production quality across multiple shipped titles including Solstice Arena, Empires and Allies, Mountain Goat Mountain, and Farmville workstreams",
+        "Partnered cross-functionally to prototype and evaluate early-stage social, mobile, and VR concepts with an emphasis on clarity, delight, and feasibility",
+        "Built interactive prototypes and tools in Unity/C# and web technologies to accelerate iteration and reduce risk for product decisions",
+        "Managed craft, schedule, and implementation tradeoffs in fast-moving production and R&D environments"
+      ],
+      "projects": [
+        {
+          "name": "Solstice Arena",
+          "description": "Shipped multiplayer battle arena title.",
+          "url": "https://www.youtube.com/watch?v=dyhl-kbjsIA"
+        },
+        {
+          "name": "Empires and Allies",
+          "description": "Shipped modern military strategy title.",
+          "url": "https://www.youtube.com/watch?v=xp8sWWBayTQ"
+        },
+        {
+          "name": "Mountain Goat Mountain",
+          "description": "Shipped mobile and VR title with approachable, high-craft interaction design.",
+          "url": "https://www.youtube.com/shorts/poa4CqH3Qj0"
+        }
+      ]
+    },
+    {
+      "company": "A Bit Lucky",
+      "logo": "/abitlucky_logo.png",
+      "title": "Lead Artist (Founding Team)",
+      "dates": "Jan 2010 - Sep 2012",
+      "description": "Founding art team member for Facebook/social games. Helped define style, pipelines, UI quality, and production practices while bridging creative direction with tooling and frontend implementation.",
+      "highlights": [
+        "Managed, directed, and tasked in-house and outsourced art teams while supporting production delivery on social games",
+        "Designed and implemented player-facing storefront UI and game surfaces for Lucky Space using HTML/JavaScript",
+        "Built animation tools, render scripts, and Photoshop automation to improve turnaround, consistency, and quality across production",
+        "Collaborated closely with engineering and product partners to ship features and improve usability"
+      ],
+      "projects": [
+        {
+          "name": "Lucky Train",
+          "description": "Shipped social game where players build and manage a railroad network.",
+          "url": "https://www.youtube.com/watch?v=ijcYMQQS1ws"
+        },
+        {
+          "name": "Lucky Space",
+          "description": "Shipped space colony management social game with player-facing storefront and game UI.",
+          "url": "https://www.youtube.com/watch?v=X1ntkR_VopY"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "React-Dockable",
+      "description": "Dockable tabbed window system for complex tools and dashboards; built for polished UX, customizable workflows, and rapid React/TypeScript product iteration.",
+      "url": "https://github.com/danfessler/react-dockable"
+    },
+    {
+      "name": "React-PanelGroup",
+      "description": "Resizable panel layout component used at scale, including by Meta; over 80k NPM downloads and designed for strong UX and developer ergonomics.",
+      "url": "https://github.com/danfessler/react-panelgroup"
+    },
+    {
+      "name": "Incite Visual Programming",
+      "description": "AI-native visual scripting prototype for authoring agentic scenarios with LLM-powered interaction concepts and accessible creator UX.",
+      "url": "https://x.com/DanFessler/status/1781069066717028644/video/1"
+    },
+    {
+      "name": "Index Painter",
+      "description": "High-craft creative tool built in React/TypeScript with WebGL-accelerated drawing, complex state management, undo, and a Photoshop-inspired UI.",
+      "url": "https://index-painter-2.netlify.app/"
+    },
+    {
+      "name": "CTX Game Engine",
+      "description": "Web-first engine and editor with React tooling, dockable workspaces, Canvas2D rendering, scene serialization, and a typed browser-to-node RPC bridge.",
+      "url": "https://github.com/DanFessler/ctx-game"
+    }
+  ]
+}

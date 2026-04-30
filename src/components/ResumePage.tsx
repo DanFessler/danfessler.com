@@ -79,7 +79,7 @@ export default function ResumePage({ resumeData, variant = "art" }: Props) {
           className={`${styles.variantLink} ${
             variant === "dev" ? styles.variantLinkActive : ""
           }`}
-          href="/resume/dev"
+          href="/resume/engineering"
         >
           Engineering
         </a>
